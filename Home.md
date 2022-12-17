@@ -1,4 +1,4 @@
-Welcome to the chromeos-on-asus-c101p wiki
+Welcome to the debian-on-asus-c101p wiki
 
 When trying to get debian working on the asus flip c101p I have tried out a lot of possibilities. The impressive cadmium project however used f2fs as filesystem, which made it impossible to resize the root filesystem. 
 https://github.com/Maccraft123/Cadmium
