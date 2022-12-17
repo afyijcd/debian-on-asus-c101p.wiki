@@ -14,6 +14,15 @@ For anyone who would like to take a shortcut I made an image to quickstart this 
 - reboot and choose ctrl - u
 
 root
+
 password is root
 
 Done
+
+
+Sources:
+https://github.com/archlinuxarm/wiki/pull/29
+https://github.com/Maccraft123/Cadmium/issues/139
+https://wiki.debian.org/InstallingDebianOn/Asus/C101PA
+https://eramons.github.io/techblog/post/asuschromebook_debian/
+https://archlinuxarm.org/platforms/armv8/rockchip/asus-chromebook-flip-c101pa
