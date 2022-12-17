@@ -18,6 +18,7 @@ For anyone who would like to take a shortcut I made an image to quickstart this 
 
 
 login: root
+
 password: root
 
 
