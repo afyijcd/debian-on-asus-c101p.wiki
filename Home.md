@@ -5,19 +5,22 @@ https://github.com/Maccraft123/Cadmium
 I have found this excellent tutorial and managed to build a basic debian system that booted on a usb. It took a while, because it needed a debian stretch base to get it built. 
 https://git.sceen.net/rbraun/debian_on_asus_c101pa.git
 
-For anyone who would like to take a shortcut I made an image to quickstart this process. It provides a basic stretch debian with wifi working to build further. Steps to take:
+For anyone who would like to take a shortcut I made an image to quickstart this process. It provides a basic stretch debian with wifi working. Steps to take:
 - download debianbase.img
 - insert usb stick (NEXT STEPS WILL DESTROY EVERYTHING ON THE DISK)
 - install recovery image creator in chromeos via chrome webstore
 - click on setting top right and choose 'use local image'
 - choose the image and finish the process
 - reboot and choose ctrl - u
+- login as root and start 'nmtui'
+- choose your wifi and quit
+- have fun with your debian on asus
+
 
 root
 
 password is root
 
-Done
 
 
 Sources:
