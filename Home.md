@@ -1,8 +1,11 @@
 Welcome to the debian-on-asus-c101p wiki
 
-When trying to get debian working on the asus flip c101p I have tried out a lot of possibilities. The impressive cadmium project however used f2fs as filesystem, which made it impossible for me to resize the root filesystem. 
+When trying to get debian working on the asus flip c101p I have tried out a lot of possibilities. The impressive cadmium project  used f2fs as filesystem, which made it impossible for me to resize the root filesystem. 
+
 https://github.com/Maccraft123/Cadmium
+
 I have found this excellent tutorial and managed to build a basic debian system that booted on a usb. It took a while, because it needed a debian stretch base to get it built. 
+
 https://git.sceen.net/rbraun/debian_on_asus_c101pa.git
 
 For anyone who would like to take a shortcut I made an image to quickstart this process. It provides a basic stretch debian with wifi working. Steps to take:
