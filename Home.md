@@ -17,9 +17,8 @@ For anyone who would like to take a shortcut I made an image to quickstart this 
 - have fun with your debian on asus
 
 
-root
-
-password is root
+login: root
+password: root
 
 
 
