@@ -1,0 +1,19 @@
+Welcome to the chromeos-on-asus-c101p wiki
+
+When trying to get debian working on the asus flip c101p I have tried out a lot of possibilities. The impressive cadmium project however used f2fs as filesystem, which made it impossible to resize the root filesystem. 
+https://github.com/Maccraft123/Cadmium
+I have found this excellent tutorial and managed to build a basic debian system that booted on a usb. It took a while, because it needed a debian stretch base to get it built. 
+https://git.sceen.net/rbraun/debian_on_asus_c101pa.git
+
+For anyone who would like to take a shortcut I made an image to quickstart this process. It provides a basic stretch debian with wifi working to build further. Steps to take:
+- download debianbase.img
+- insert usb stick (THIS WILL DESTROY EVERYTING ON THE DISK)
+- install recovery image creator in chromeos via chrome webstore
+- click on setting top right and choose 'use local image'
+- choose the image and finish the process
+- reboot and choose ctrl - u
+
+root
+password is root
+
+Done
