@@ -7,7 +7,7 @@ https://git.sceen.net/rbraun/debian_on_asus_c101pa.git
 
 For anyone who would like to take a shortcut I made an image to quickstart this process. It provides a basic stretch debian with wifi working to build further. Steps to take:
 - download debianbase.img
-- insert usb stick (THIS WILL DESTROY EVERYTING ON THE DISK)
+- insert usb stick (NEXT STEPS WILL DESTROY EVERYTHING ON THE DISK)
 - install recovery image creator in chromeos via chrome webstore
 - click on setting top right and choose 'use local image'
 - choose the image and finish the process
