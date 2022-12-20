@@ -9,7 +9,7 @@ I have found this excellent tutorial and managed to build a basic debian system 
 https://git.sceen.net/rbraun/debian_on_asus_c101pa.git
 
 For anyone who would like to take a shortcut I made an image using rbrauns directions. Use this to quickstart your projects. It provides a basic stretch debian with wifi working. Steps to take:
-- download debianbase.img
+- download debianbase.img (tbd)
 - insert usb stick (NEXT STEPS WILL DESTROY EVERYTHING ON THE DISK)
 - install recovery image creator in chromeos via chrome webstore
 - click on setting top right and choose 'use local image'
@@ -18,7 +18,8 @@ For anyone who would like to take a shortcut I made an image using rbrauns direc
 - login as root and start 'nmtui'
 - choose your wifi and quit
 - have fun with your debian on asus
-
+- after setting up gnome, i noticed rotating login and desktop. This can be fixed by deleting the iio sensor proxy package
+- apt purge iio-sensor-proxy
 
 login: root
 
