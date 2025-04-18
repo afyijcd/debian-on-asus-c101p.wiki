@@ -9,6 +9,10 @@ Velvet OS. Readymade image with debian bookworm for Asus flipbook C101P
 https://velvet-os.github.io/
 https://github.com/hexdump0815/imagebuilder/releases/tag/231001-01
 
+Postmarket OS - a Netherlands alpine linux based os
+https://wiki.postmarketos.org/wiki/Google_Gru_Chromebook_(google-gru)
+
+
 ====
 
 
