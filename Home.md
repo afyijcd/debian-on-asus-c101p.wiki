@@ -1,5 +1,17 @@
 Welcome to the debian-on-asus-c101p wiki
 
+
+update april 2025
+Found some interesting links.
+Installing libreboot - https://libreboot.org/docs/install/chromebooks.html
+
+Velvet OS. Readymade image with debian bookworm for Asus flipbook C101P
+https://velvet-os.github.io/
+https://github.com/hexdump0815/imagebuilder/releases/tag/231001-01
+
+====
+
+
 When trying to get debian working on the asus flip c101p I have tried out a lot of possibilities. The impressive cadmium project  used f2fs as filesystem, which made it impossible for me to resize the root filesystem. 
 
 https://github.com/Maccraft123/Cadmium
